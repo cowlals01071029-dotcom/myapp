@@ -1,0 +1,6 @@
+{
+  "name": "SCAN LAB",
+  "description": "모바일 F-패턴 시선 추적 기반 디지털 콘텐츠 라이팅 및 스캔 구조 최적화 스튜디오",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
